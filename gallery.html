@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primarch Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Primarchs of the Imperium</h1>
+    <p>The Emperor’s sons — divided by loyalty, bound by destiny.</p>
+  </header>
+
+  <!--Filter Buttons-->
+  <input type="radio" id="all" name="filter" checked>
+  <input type="radio" id="loyalist" name="filter">
+  <input type="radio" id="traitor" name="filter">
+
+  <div class="filter-buttons">
+    <label for="all">All</label>
+    <label for="loyalist">Loyalists</label>
+    <label for="traitor">Traitors</label>
+  </div>
+
+  <!--Image Gallery-->
+  <section class="gallery">
+
+    <!-- I (Lion El’Jonson/If Suspicion was a Royal Knight, also a badass) -->
+    <div class="card" data-category="loyalist">
+      <img src="images/1.LionElJonson2.webp" alt="Lion El’Jonson">
+      <div class="card-info">
+        <h2>I – Lion El’Jonson</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the Dark Angels — the First, shrouded in mystery.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- II (Fulgrim/Hot as hell, but corrupted now as hell, also very weak, WEEAAAKK!) -->
+    <div class="card" data-category="traitor">
+      <img src="images/2.Mauro-belfiore-fulgrim-final.webp" alt="Fulgrim">
+      <div class="card-info">
+        <h2>II – Fulgrim</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the Emperor’s Children — obsessed with perfection.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- III (Perturabo/Peter Turbo - Perputually Disappointed, but still a badass. Just very underappreciated.) -->
+    <div class="card" data-category="traitor">
+      <img src="images/3.PerturaboSolarWar.webp" alt="Perturabo">
+      <div class="card-info">
+        <h2>III – Perturabo</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the Iron Warriors — master of siegecraft and bitterness.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IV (Jaghatai Khan/ Shagatai Kaaahhnn/ Speedy Vroom Vroom) -->
+    <div class="card" data-category="loyalist">
+      <img src="images/4.WS2_Warlord_Jaghatai_Khan_v2_Israel_Llona.webp" alt="Jaghatai Khan">
+      <div class="card-info">
+        <h2>IV – Jaghatai Khan</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the White Scars — master of speed and freedom.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- V (Leman Russ / Lemon Rust / Space Furry) -->
+    <div class="card" data-category="loyalist">
+      <img src="images/5.Leman_Russ.webp" alt="Leman Russ">
+      <div class="card-info">
+        <h2>V – Leman Russ</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the Space Wolves — the Emperor’s executioner.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VI (Rogal Dorn / Autistically Blunt --In lore he is, he's very smart, but blunt)-->
+    <div class="card" data-category="loyalist">
+      <img src="images/6.Rogal_Dorn.webp" alt="Rogal Dorn">
+      <div class="card-info">
+        <h2>VI – Rogal Dorn</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the Imperial Fists — unbreakable in defense.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VII (Konrad Curze / Evil Batman / "Jaywalking? Sentence is Death.")-->
+    <div class="card" data-category="traitor">
+      <img src="images/7.KonradCurzeCrusade.webp" alt="Konrad Curze">
+      <div class="card-info">
+        <h2>VII – Konrad Curze</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the Night Lords — prophet of terror and death.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIII (Sanginius / Hot Angel Primarch / Got clapped in the Heresy.)-->
+    <div class="card" data-category="loyalist">
+      <img src="images/8.SanguiniousArt.webp" alt="Sanguinius">
+      <div class="card-info">
+        <h2>VIII – Sanguinius</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the Blood Angels — angelic and tragic hero.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IX (Ferrus Manus / Forgettable as hell / Just a head now.)-->
+    <div class="card" data-category="loyalist">
+      <img src="images/9.Ferrus.webp" alt="Ferrus Manus">
+      <div class="card-info">
+        <h2>IX – Ferrus Manus</h2>
+        <span class="tag">Loyalist</span>
+        <div class="overlay">
+          <p>Primarch of the Iron Hands — master of machine and flesh.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- X (Angron/REEEEEEEE, TURN ONE CHARGE! ANGY BOI!)-->
+    <div class="card" data-category="traitor">
+      <img src="images/9.Red_Angel_Coverart_Mikhail_Savier.webp" alt="Angron">
+      <div class="card-info">
+        <h2>X – Angron</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the World Eaters — the embodiment of rage.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- XI (Mortarion / Stinky, Stinky[literally], hypocrite)-->
+    <div class="card" data-category="traitor">
+      <img src="images/11.The_Death_Lord.webp" alt="Mortarion">
+      <div class="card-info">
+        <h2>XI – Mortarion</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the Death Guard — lord of decay and pestilence.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- XII (Magnus the Red / He did Nothing Wrong guys, lol) -->
+    <div class="card" data-category="traitor">
+      <img src="images/12.Magnus-1.webp" alt="Magnus the Red">
+      <div class="card-info">
+        <h2>XII – Magnus the Red</h2>
+        <span class="tag">Traitor</span>
+        <div class="overlay">
+          <p>Primarch of the Thousand Sons — master of sorcery and knowledge.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Emperor Protects | Hi, I'm Dominic, and I like Warhammer (Kinda)</p>
+  </footer>
+
+</body>
+</html>
